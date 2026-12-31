@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & local config
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django local runtime artifacts
+db.sqlite3
+db.sqlite3-journal
+*.log
+staticfiles/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Archives / temporary exports
+*.zip

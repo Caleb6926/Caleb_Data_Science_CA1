@@ -1,0 +1,601 @@
+observation_id,season,disease
+1,Long dry,Respiratory infection
+2,Long dry,Typhoid fever
+3,Long dry,Malaria
+4,Long dry,Respiratory infection
+5,Long dry,Respiratory infection
+6,Long dry,Respiratory infection
+7,Long dry,Respiratory infection
+8,Long dry,Malaria
+9,Long dry,Respiratory infection
+10,Long dry,Malaria
+11,Long dry,Respiratory infection
+12,Long dry,Diarrhoea
+13,Long dry,Skin infection
+14,Long dry,Respiratory infection
+15,Long dry,Malaria
+16,Long dry,Typhoid fever
+17,Long dry,Respiratory infection
+18,Long dry,Skin infection
+19,Long dry,Typhoid fever
+20,Long dry,Skin infection
+21,Long dry,Typhoid fever
+22,Long dry,Skin infection
+23,Long dry,Respiratory infection
+24,Long dry,Skin infection
+25,Long dry,Skin infection
+26,Long dry,Malaria
+27,Long dry,Respiratory infection
+28,Long dry,Typhoid fever
+29,Long dry,Respiratory infection
+30,Long dry,Typhoid fever
+31,Long dry,Diarrhoea
+32,Long dry,Diarrhoea
+33,Long dry,Malaria
+34,Long dry,Respiratory infection
+35,Long dry,Respiratory infection
+36,Long dry,Skin infection
+37,Long dry,Respiratory infection
+38,Long dry,Malaria
+39,Long dry,Respiratory infection
+40,Long dry,Diarrhoea
+41,Long dry,Typhoid fever
+42,Long dry,Malaria
+43,Long dry,Malaria
+44,Long dry,Respiratory infection
+45,Long dry,Typhoid fever
+46,Long dry,Typhoid fever
+47,Long dry,Respiratory infection
+48,Long dry,Respiratory infection
+49,Long dry,Typhoid fever
+50,Long dry,Respiratory infection
+51,Long dry,Respiratory infection
+52,Long dry,Diarrhoea
+53,Long dry,Respiratory infection
+54,Long dry,Skin infection
+55,Long dry,Respiratory infection
+56,Long dry,Skin infection
+57,Long dry,Respiratory infection
+58,Long dry,Respiratory infection
+59,Long dry,Typhoid fever
+60,Long dry,Respiratory infection
+61,Long dry,Skin infection
+62,Long dry,Malaria
+63,Long dry,Malaria
+64,Long dry,Skin infection
+65,Long dry,Diarrhoea
+66,Long dry,Skin infection
+67,Long dry,Diarrhoea
+68,Long dry,Respiratory infection
+69,Long dry,Respiratory infection
+70,Long dry,Malaria
+71,Long dry,Malaria
+72,Long dry,Typhoid fever
+73,Long dry,Respiratory infection
+74,Long dry,Skin infection
+75,Long dry,Malaria
+76,Long dry,Typhoid fever
+77,Long dry,Respiratory infection
+78,Long dry,Malaria
+79,Long dry,Respiratory infection
+80,Long dry,Skin infection
+81,Long dry,Respiratory infection
+82,Long dry,Respiratory infection
+83,Long dry,Malaria
+84,Long dry,Diarrhoea
+85,Long dry,Typhoid fever
+86,Long dry,Skin infection
+87,Long dry,Malaria
+88,Long dry,Typhoid fever
+89,Long dry,Typhoid fever
+90,Long dry,Respiratory infection
+91,Long dry,Diarrhoea
+92,Long dry,Respiratory infection
+93,Long dry,Typhoid fever
+94,Long dry,Typhoid fever
+95,Long dry,Skin infection
+96,Long dry,Skin infection
+97,Long dry,Skin infection
+98,Long dry,Typhoid fever
+99,Long dry,Malaria
+100,Long dry,Typhoid fever
+101,Long dry,Malaria
+102,Long dry,Skin infection
+103,Long dry,Skin infection
+104,Long dry,Malaria
+105,Long dry,Respiratory infection
+106,Long dry,Diarrhoea
+107,Long dry,Respiratory infection
+108,Long dry,Typhoid fever
+109,Long dry,Malaria
+110,Long dry,Malaria
+111,Long dry,Malaria
+112,Long dry,Malaria
+113,Long dry,Typhoid fever
+114,Long dry,Diarrhoea
+115,Long dry,Respiratory infection
+116,Long dry,Diarrhoea
+117,Long dry,Skin infection
+118,Long dry,Respiratory infection
+119,Long dry,Skin infection
+120,Long dry,Diarrhoea
+121,Long dry,Respiratory infection
+122,Long dry,Diarrhoea
+123,Long dry,Respiratory infection
+124,Long dry,Skin infection
+125,Long dry,Typhoid fever
+126,Long dry,Typhoid fever
+127,Long dry,Skin infection
+128,Long dry,Respiratory infection
+129,Long dry,Diarrhoea
+130,Long dry,Diarrhoea
+131,Long dry,Skin infection
+132,Long dry,Malaria
+133,Long dry,Skin infection
+134,Long dry,Typhoid fever
+135,Long dry,Respiratory infection
+136,Long dry,Diarrhoea
+137,Long dry,Skin infection
+138,Long dry,Skin infection
+139,Long dry,Skin infection
+140,Long dry,Diarrhoea
+141,Long dry,Typhoid fever
+142,Long dry,Malaria
+143,Long dry,Malaria
+144,Long dry,Respiratory infection
+145,Long dry,Typhoid fever
+146,Long dry,Diarrhoea
+147,Long dry,Respiratory infection
+148,Long dry,Skin infection
+149,Long dry,Diarrhoea
+150,Long dry,Skin infection
+151,Short rainy,Malaria
+152,Short rainy,Typhoid fever
+153,Short rainy,Skin infection
+154,Short rainy,Malaria
+155,Short rainy,Skin infection
+156,Short rainy,Typhoid fever
+157,Short rainy,Malaria
+158,Short rainy,Malaria
+159,Short rainy,Skin infection
+160,Short rainy,Diarrhoea
+161,Short rainy,Malaria
+162,Short rainy,Skin infection
+163,Short rainy,Malaria
+164,Short rainy,Diarrhoea
+165,Short rainy,Skin infection
+166,Short rainy,Skin infection
+167,Short rainy,Skin infection
+168,Short rainy,Malaria
+169,Short rainy,Typhoid fever
+170,Short rainy,Diarrhoea
+171,Short rainy,Diarrhoea
+172,Short rainy,Respiratory infection
+173,Short rainy,Skin infection
+174,Short rainy,Malaria
+175,Short rainy,Typhoid fever
+176,Short rainy,Diarrhoea
+177,Short rainy,Respiratory infection
+178,Short rainy,Respiratory infection
+179,Short rainy,Skin infection
+180,Short rainy,Skin infection
+181,Short rainy,Respiratory infection
+182,Short rainy,Malaria
+183,Short rainy,Diarrhoea
+184,Short rainy,Respiratory infection
+185,Short rainy,Malaria
+186,Short rainy,Malaria
+187,Short rainy,Typhoid fever
+188,Short rainy,Typhoid fever
+189,Short rainy,Malaria
+190,Short rainy,Malaria
+191,Short rainy,Malaria
+192,Short rainy,Skin infection
+193,Short rainy,Skin infection
+194,Short rainy,Diarrhoea
+195,Short rainy,Respiratory infection
+196,Short rainy,Malaria
+197,Short rainy,Typhoid fever
+198,Short rainy,Malaria
+199,Short rainy,Malaria
+200,Short rainy,Respiratory infection
+201,Short rainy,Diarrhoea
+202,Short rainy,Typhoid fever
+203,Short rainy,Diarrhoea
+204,Short rainy,Malaria
+205,Short rainy,Malaria
+206,Short rainy,Malaria
+207,Short rainy,Malaria
+208,Short rainy,Typhoid fever
+209,Short rainy,Typhoid fever
+210,Short rainy,Typhoid fever
+211,Short rainy,Typhoid fever
+212,Short rainy,Respiratory infection
+213,Short rainy,Malaria
+214,Short rainy,Diarrhoea
+215,Short rainy,Malaria
+216,Short rainy,Malaria
+217,Short rainy,Malaria
+218,Short rainy,Diarrhoea
+219,Short rainy,Diarrhoea
+220,Short rainy,Diarrhoea
+221,Short rainy,Malaria
+222,Short rainy,Diarrhoea
+223,Short rainy,Diarrhoea
+224,Short rainy,Diarrhoea
+225,Short rainy,Malaria
+226,Short rainy,Respiratory infection
+227,Short rainy,Typhoid fever
+228,Short rainy,Malaria
+229,Short rainy,Malaria
+230,Short rainy,Malaria
+231,Short rainy,Malaria
+232,Short rainy,Malaria
+233,Short rainy,Malaria
+234,Short rainy,Skin infection
+235,Short rainy,Malaria
+236,Short rainy,Diarrhoea
+237,Short rainy,Malaria
+238,Short rainy,Diarrhoea
+239,Short rainy,Skin infection
+240,Short rainy,Typhoid fever
+241,Short rainy,Skin infection
+242,Short rainy,Malaria
+243,Short rainy,Respiratory infection
+244,Short rainy,Respiratory infection
+245,Short rainy,Respiratory infection
+246,Short rainy,Typhoid fever
+247,Short rainy,Respiratory infection
+248,Short rainy,Respiratory infection
+249,Short rainy,Malaria
+250,Short rainy,Typhoid fever
+251,Short rainy,Respiratory infection
+252,Short rainy,Malaria
+253,Short rainy,Malaria
+254,Short rainy,Typhoid fever
+255,Short rainy,Respiratory infection
+256,Short rainy,Malaria
+257,Short rainy,Typhoid fever
+258,Short rainy,Respiratory infection
+259,Short rainy,Typhoid fever
+260,Short rainy,Malaria
+261,Short rainy,Respiratory infection
+262,Short rainy,Malaria
+263,Short rainy,Respiratory infection
+264,Short rainy,Skin infection
+265,Short rainy,Respiratory infection
+266,Short rainy,Diarrhoea
+267,Short rainy,Respiratory infection
+268,Short rainy,Malaria
+269,Short rainy,Typhoid fever
+270,Short rainy,Typhoid fever
+271,Short rainy,Skin infection
+272,Short rainy,Diarrhoea
+273,Short rainy,Skin infection
+274,Short rainy,Malaria
+275,Short rainy,Skin infection
+276,Short rainy,Diarrhoea
+277,Short rainy,Respiratory infection
+278,Short rainy,Skin infection
+279,Short rainy,Diarrhoea
+280,Short rainy,Malaria
+281,Short rainy,Typhoid fever
+282,Short rainy,Malaria
+283,Short rainy,Malaria
+284,Short rainy,Malaria
+285,Short rainy,Typhoid fever
+286,Short rainy,Respiratory infection
+287,Short rainy,Skin infection
+288,Short rainy,Diarrhoea
+289,Short rainy,Skin infection
+290,Short rainy,Diarrhoea
+291,Short rainy,Skin infection
+292,Short rainy,Diarrhoea
+293,Short rainy,Respiratory infection
+294,Short rainy,Respiratory infection
+295,Short rainy,Respiratory infection
+296,Short rainy,Diarrhoea
+297,Short rainy,Diarrhoea
+298,Short rainy,Respiratory infection
+299,Short rainy,Malaria
+300,Short rainy,Typhoid fever
+301,Short dry,Respiratory infection
+302,Short dry,Respiratory infection
+303,Short dry,Respiratory infection
+304,Short dry,Skin infection
+305,Short dry,Malaria
+306,Short dry,Typhoid fever
+307,Short dry,Respiratory infection
+308,Short dry,Diarrhoea
+309,Short dry,Diarrhoea
+310,Short dry,Skin infection
+311,Short dry,Malaria
+312,Short dry,Malaria
+313,Short dry,Diarrhoea
+314,Short dry,Typhoid fever
+315,Short dry,Skin infection
+316,Short dry,Respiratory infection
+317,Short dry,Respiratory infection
+318,Short dry,Respiratory infection
+319,Short dry,Malaria
+320,Short dry,Respiratory infection
+321,Short dry,Typhoid fever
+322,Short dry,Respiratory infection
+323,Short dry,Malaria
+324,Short dry,Respiratory infection
+325,Short dry,Typhoid fever
+326,Short dry,Respiratory infection
+327,Short dry,Typhoid fever
+328,Short dry,Typhoid fever
+329,Short dry,Malaria
+330,Short dry,Typhoid fever
+331,Short dry,Skin infection
+332,Short dry,Diarrhoea
+333,Short dry,Typhoid fever
+334,Short dry,Diarrhoea
+335,Short dry,Diarrhoea
+336,Short dry,Malaria
+337,Short dry,Skin infection
+338,Short dry,Skin infection
+339,Short dry,Respiratory infection
+340,Short dry,Malaria
+341,Short dry,Skin infection
+342,Short dry,Skin infection
+343,Short dry,Respiratory infection
+344,Short dry,Diarrhoea
+345,Short dry,Diarrhoea
+346,Short dry,Malaria
+347,Short dry,Respiratory infection
+348,Short dry,Malaria
+349,Short dry,Respiratory infection
+350,Short dry,Diarrhoea
+351,Short dry,Respiratory infection
+352,Short dry,Skin infection
+353,Short dry,Malaria
+354,Short dry,Malaria
+355,Short dry,Respiratory infection
+356,Short dry,Respiratory infection
+357,Short dry,Skin infection
+358,Short dry,Typhoid fever
+359,Short dry,Diarrhoea
+360,Short dry,Diarrhoea
+361,Short dry,Malaria
+362,Short dry,Typhoid fever
+363,Short dry,Skin infection
+364,Short dry,Respiratory infection
+365,Short dry,Malaria
+366,Short dry,Diarrhoea
+367,Short dry,Typhoid fever
+368,Short dry,Respiratory infection
+369,Short dry,Diarrhoea
+370,Short dry,Typhoid fever
+371,Short dry,Diarrhoea
+372,Short dry,Respiratory infection
+373,Short dry,Skin infection
+374,Short dry,Respiratory infection
+375,Short dry,Typhoid fever
+376,Short dry,Typhoid fever
+377,Short dry,Skin infection
+378,Short dry,Typhoid fever
+379,Short dry,Typhoid fever
+380,Short dry,Skin infection
+381,Short dry,Diarrhoea
+382,Short dry,Malaria
+383,Short dry,Respiratory infection
+384,Short dry,Typhoid fever
+385,Short dry,Typhoid fever
+386,Short dry,Diarrhoea
+387,Short dry,Typhoid fever
+388,Short dry,Skin infection
+389,Short dry,Typhoid fever
+390,Short dry,Malaria
+391,Short dry,Diarrhoea
+392,Short dry,Respiratory infection
+393,Short dry,Typhoid fever
+394,Short dry,Diarrhoea
+395,Short dry,Malaria
+396,Short dry,Diarrhoea
+397,Short dry,Malaria
+398,Short dry,Skin infection
+399,Short dry,Diarrhoea
+400,Short dry,Skin infection
+401,Short dry,Typhoid fever
+402,Short dry,Respiratory infection
+403,Short dry,Malaria
+404,Short dry,Malaria
+405,Short dry,Malaria
+406,Short dry,Respiratory infection
+407,Short dry,Respiratory infection
+408,Short dry,Malaria
+409,Short dry,Malaria
+410,Short dry,Typhoid fever
+411,Short dry,Diarrhoea
+412,Short dry,Skin infection
+413,Short dry,Skin infection
+414,Short dry,Diarrhoea
+415,Short dry,Respiratory infection
+416,Short dry,Skin infection
+417,Short dry,Respiratory infection
+418,Short dry,Typhoid fever
+419,Short dry,Skin infection
+420,Short dry,Malaria
+421,Short dry,Malaria
+422,Short dry,Skin infection
+423,Short dry,Respiratory infection
+424,Short dry,Diarrhoea
+425,Short dry,Malaria
+426,Short dry,Diarrhoea
+427,Short dry,Skin infection
+428,Short dry,Malaria
+429,Short dry,Diarrhoea
+430,Short dry,Malaria
+431,Short dry,Malaria
+432,Short dry,Malaria
+433,Short dry,Diarrhoea
+434,Short dry,Diarrhoea
+435,Short dry,Typhoid fever
+436,Short dry,Diarrhoea
+437,Short dry,Diarrhoea
+438,Short dry,Typhoid fever
+439,Short dry,Diarrhoea
+440,Short dry,Respiratory infection
+441,Short dry,Malaria
+442,Short dry,Diarrhoea
+443,Short dry,Malaria
+444,Short dry,Malaria
+445,Short dry,Respiratory infection
+446,Short dry,Respiratory infection
+447,Short dry,Malaria
+448,Short dry,Respiratory infection
+449,Short dry,Respiratory infection
+450,Short dry,Typhoid fever
+451,Long rainy,Skin infection
+452,Long rainy,Typhoid fever
+453,Long rainy,Skin infection
+454,Long rainy,Typhoid fever
+455,Long rainy,Respiratory infection
+456,Long rainy,Diarrhoea
+457,Long rainy,Typhoid fever
+458,Long rainy,Malaria
+459,Long rainy,Malaria
+460,Long rainy,Skin infection
+461,Long rainy,Skin infection
+462,Long rainy,Diarrhoea
+463,Long rainy,Malaria
+464,Long rainy,Malaria
+465,Long rainy,Respiratory infection
+466,Long rainy,Malaria
+467,Long rainy,Malaria
+468,Long rainy,Skin infection
+469,Long rainy,Diarrhoea
+470,Long rainy,Diarrhoea
+471,Long rainy,Malaria
+472,Long rainy,Malaria
+473,Long rainy,Diarrhoea
+474,Long rainy,Respiratory infection
+475,Long rainy,Malaria
+476,Long rainy,Respiratory infection
+477,Long rainy,Malaria
+478,Long rainy,Skin infection
+479,Long rainy,Respiratory infection
+480,Long rainy,Respiratory infection
+481,Long rainy,Malaria
+482,Long rainy,Malaria
+483,Long rainy,Malaria
+484,Long rainy,Diarrhoea
+485,Long rainy,Malaria
+486,Long rainy,Respiratory infection
+487,Long rainy,Malaria
+488,Long rainy,Diarrhoea
+489,Long rainy,Diarrhoea
+490,Long rainy,Diarrhoea
+491,Long rainy,Malaria
+492,Long rainy,Typhoid fever
+493,Long rainy,Typhoid fever
+494,Long rainy,Malaria
+495,Long rainy,Malaria
+496,Long rainy,Typhoid fever
+497,Long rainy,Skin infection
+498,Long rainy,Respiratory infection
+499,Long rainy,Malaria
+500,Long rainy,Diarrhoea
+501,Long rainy,Malaria
+502,Long rainy,Malaria
+503,Long rainy,Malaria
+504,Long rainy,Malaria
+505,Long rainy,Malaria
+506,Long rainy,Malaria
+507,Long rainy,Malaria
+508,Long rainy,Malaria
+509,Long rainy,Respiratory infection
+510,Long rainy,Malaria
+511,Long rainy,Malaria
+512,Long rainy,Skin infection
+513,Long rainy,Malaria
+514,Long rainy,Respiratory infection
+515,Long rainy,Typhoid fever
+516,Long rainy,Diarrhoea
+517,Long rainy,Malaria
+518,Long rainy,Skin infection
+519,Long rainy,Diarrhoea
+520,Long rainy,Malaria
+521,Long rainy,Malaria
+522,Long rainy,Malaria
+523,Long rainy,Malaria
+524,Long rainy,Typhoid fever
+525,Long rainy,Diarrhoea
+526,Long rainy,Malaria
+527,Long rainy,Diarrhoea
+528,Long rainy,Malaria
+529,Long rainy,Malaria
+530,Long rainy,Malaria
+531,Long rainy,Typhoid fever
+532,Long rainy,Malaria
+533,Long rainy,Skin infection
+534,Long rainy,Malaria
+535,Long rainy,Malaria
+536,Long rainy,Malaria
+537,Long rainy,Typhoid fever
+538,Long rainy,Respiratory infection
+539,Long rainy,Skin infection
+540,Long rainy,Typhoid fever
+541,Long rainy,Respiratory infection
+542,Long rainy,Diarrhoea
+543,Long rainy,Malaria
+544,Long rainy,Diarrhoea
+545,Long rainy,Typhoid fever
+546,Long rainy,Respiratory infection
+547,Long rainy,Malaria
+548,Long rainy,Skin infection
+549,Long rainy,Respiratory infection
+550,Long rainy,Skin infection
+551,Long rainy,Typhoid fever
+552,Long rainy,Malaria
+553,Long rainy,Respiratory infection
+554,Long rainy,Typhoid fever
+555,Long rainy,Malaria
+556,Long rainy,Diarrhoea
+557,Long rainy,Malaria
+558,Long rainy,Typhoid fever
+559,Long rainy,Respiratory infection
+560,Long rainy,Diarrhoea
+561,Long rainy,Malaria
+562,Long rainy,Typhoid fever
+563,Long rainy,Skin infection
+564,Long rainy,Typhoid fever
+565,Long rainy,Malaria
+566,Long rainy,Malaria
+567,Long rainy,Typhoid fever
+568,Long rainy,Typhoid fever
+569,Long rainy,Malaria
+570,Long rainy,Respiratory infection
+571,Long rainy,Typhoid fever
+572,Long rainy,Skin infection
+573,Long rainy,Diarrhoea
+574,Long rainy,Malaria
+575,Long rainy,Malaria
+576,Long rainy,Respiratory infection
+577,Long rainy,Typhoid fever
+578,Long rainy,Typhoid fever
+579,Long rainy,Malaria
+580,Long rainy,Skin infection
+581,Long rainy,Malaria
+582,Long rainy,Typhoid fever
+583,Long rainy,Diarrhoea
+584,Long rainy,Malaria
+585,Long rainy,Skin infection
+586,Long rainy,Diarrhoea
+587,Long rainy,Respiratory infection
+588,Long rainy,Typhoid fever
+589,Long rainy,Malaria
+590,Long rainy,Typhoid fever
+591,Long rainy,Typhoid fever
+592,Long rainy,Respiratory infection
+593,Long rainy,Malaria
+594,Long rainy,Diarrhoea
+595,Long rainy,Malaria
+596,Long rainy,Malaria
+597,Long rainy,Diarrhoea
+598,Long rainy,Malaria
+599,Long rainy,Malaria
+600,Long rainy,Respiratory infection
