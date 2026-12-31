@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diseases by season: Correspondence Analysis</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314453d'/%3E%3Ccircle cx='12' cy='18' r='5' fill='%2359b3a3'/%3E%3Crect x='17' y='9' width='8' height='8' fill='%23e88d3a'/%3E%3C/svg%3E">
+<style>
+body{font:16px/1.55 system-ui,sans-serif;margin:0;background:#f5f8f7;color:#17302c}
+header{background:#14453d;color:#fff;padding:28px 5%}h1,h2{font-family:Georgia,serif;margin:.2em 0}
+nav{padding:10px 5%;background:#fff;position:sticky;top:0;display:flex;flex-wrap:wrap;gap:6px 16px;border-bottom:1px solid #dde6e3;z-index:10}nav a{color:#14453d;white-space:nowrap}
+section{padding:18px 5%;scroll-margin-top:76px}.scroll{overflow-x:auto}
+table{border-collapse:collapse;background:#fff;margin:10px 0}td,th{border:1px solid #cddbd7;padding:6px 10px;text-align:right}th:first-child{text-align:left}
+svg{width:100%;max-width:720px;background:#fff;border:1px solid #cddbd7}text{font-size:12px;fill:#17302c}.lbl{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+#fields{display:flex;flex-wrap:wrap;gap:8px 14px;margin:10px 0}#fields label{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}input{width:5.5em;padding:4px 6px}button,select{padding:6px 12px}#msg{color:#a12622}
+</style>
+<header><h1>Diseases seen in health centres, by season</h1><p>Correspondence Analysis (AFC) on <b>simulated</b> data. These are not real patient records.</p></header>
+<nav><a href="#data">Data</a><a href="#ca">Analysis</a><a href="#map">Factor map</a><a href="#new">New observation</a></nav>
+<section id="data"><h2>Data</h2><p id="status">Loading analysis…</p><div id="tables"></div></section>
+<section id="ca"><h2>Analysis</h2><div id="stats"></div></section>
+<section id="map"><h2>Factor map</h2><p>Circles are diseases, squares are seasons. Compare diseases with diseases and seasons with seasons by distance. Between the two groups, read direction from the centre, not distance.</p><div id="plot"></div><div id="reading"></div></section>
+<section id="new"><h2>New observation</h2><p>Enter counts for a new disease across seasons, or for a new period across diseases. It is projected without changing the model.</p>
+<select id="type" aria-label="Type"><option value="row">New disease (row)</option><option value="column">New period (column)</option></select>
+<div id="fields"></div><button id="go">Project observation</button><p id="msg" role="alert"></p><div id="result"></div></section>
+<script>
+const $=id=>document.getElementById(id);let A;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const f=(v,d=3)=>Number(v).toFixed(d);
+function table(title,rows,cols,m,d=3,heat){return `<h3>${title}</h3><div class="scroll"><table><tr><th></th>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>${rows.map((r,i)=>`<tr><th>${esc(r)}</th>${m[i].map(v=>`<td${heat?` style="background:rgba(${v>0?'214,120,40':'40,110,190'},${Math.min(Math.abs(v)/5,.7)})"`:''}>${f(v,d)}</td>`).join('')}</tr>`).join('')}</table></div>`}
+function bars(title,labels,vals,dec=0){const max=Math.max(...vals)||1;return `<h3>${title}</h3><svg viewBox="0 0 600 ${labels.length*28}" role="img" aria-label="${title}">${labels.map((l,i)=>`<text x="0" y="${i*28+18}">${esc(l)}</text><rect x="160" y="${i*28+5}" height="18" width="${vals[i]/max*370}" fill="#2b7a6b"/><text x="${166+vals[i]/max*370}" y="${i*28+18}">${f(vals[i],dec)}</text>`).join('')}</svg>`}
+function map(extra){const F=A.row_coords,G=A.column_coords;const all=[...F,...G,...(extra?[extra]:[])];
+const m=Math.max(...all.flatMap(p=>[Math.abs(p[0]),Math.abs(p[1]||0)]))*1.45||1;const x=v=>320+v/m*220,y=v=>240-(v||0)/m*200;
+const items=[...F.map((p,i)=>({p,l:A.rows[i],sq:false,col:'#2b7a6b'})),...G.map((p,i)=>({p,l:A.columns[i],sq:true,col:'#d67828'})),...(extra?[{p:extra,l:'New',sq:false,col:'#a12622'}]:[])];
+const placed=[{x:525,y:216,x2:636,y2:237},{x:324,y:2,x2:425,y2:20}];const hit=(a,b)=>a.x<b.x2+4&&a.x2+4>b.x&&a.y<b.y2+3&&a.y2+3>b.y;
+const pts=items.map(it=>({cx:x(it.p[0]),cy:y(it.p[1])}));
+const cand=[[10,-12,'start'],[-10,-12,'end'],[10,16,'start'],[-10,16,'end'],[0,-18,'middle'],[0,24,'middle'],[12,-28,'start'],[-12,-28,'end'],[12,32,'start'],[-12,32,'end'],[0,-38,'middle'],[0,44,'middle'],[0,-52,'middle'],[0,58,'middle']];
+const labels=items.map((it,idx)=>{const cx=pts[idx].cx,cy=pts[idx].cy,w=it.l.length*6.6+6,h=15;let pick=null;
+for(const [dx,dy,anc] of cand){const tx=cx+dx,ty=cy+dy;const lx=anc=='start'?tx:anc=='end'?tx-w:tx-w/2;const box={x:lx,y:ty-12,x2:lx+w,y2:ty+3};
+if(box.x<6||box.x2>634||box.y<20||box.y2>472)continue;
+const clashLbl=placed.some(b=>hit(box,b));const clashPt=pts.some((pt,j)=>j!==idx&&hit(box,{x:pt.cx-8,y:pt.cy-8,x2:pt.cx+8,y2:pt.cy+8}));
+if(!clashLbl&&!clashPt){pick={tx,ty,anc,box,moved:Math.hypot(dx,dy)>20};break}}
+if(!pick){const tx=cx+10,ty=cy-12;pick={tx,ty,anc:'start',box:{x:tx,y:ty-12,x2:tx+w,y2:ty+3},moved:false}}
+placed.push(pick.box);const line=pick.moved?`<line x1="${cx}" y1="${cy}" x2="${pick.tx}" y2="${pick.ty-4}" stroke="${it.col}" stroke-width="0.9" stroke-opacity="0.6"/>`:'';
+const shape=it.sq?`<rect x="${cx-6}" y="${cy-6}" width="12" height="12" fill="${it.col}" stroke="#fff" stroke-width="1"/>`:`<circle cx="${cx}" cy="${cy}" r="6" fill="${it.col}" stroke="#fff" stroke-width="1"/>`;
+return line+shape+`<text class="lbl" x="${pick.tx}" y="${pick.ty}" text-anchor="${pick.anc}" fill="${it.col=='#d67828'?'#8a4710':it.col}">${esc(it.l)}</text>`}).join('');
+$('plot').innerHTML=`<svg viewBox="0 0 640 480" role="img" aria-label="Factor map"><line x1="0" y1="240" x2="640" y2="240" stroke="#aaa"/><line x1="320" y1="0" x2="320" y2="480" stroke="#aaa"/><text class="lbl" x="632" y="232" text-anchor="end">Axis 1 (${f(A.inertia_pct[0],1)}%)</text><text class="lbl" x="328" y="16">Axis 2 (${f(A.inertia_pct[1]||0,1)}%)</text>${labels}</svg>`}
+function fields(){$('fields').innerHTML=($('type').value=='row'?A.columns:A.rows).map(l=>`<label>${esc(l)}<input type="number" min="0" step="1" value="0" data-l="${esc(l)}"></label>`).join('');$('result').innerHTML='';$('msg').textContent=''}
+function render(){const R=A.rows,C=A.columns,axes=A.eigenvalues.map((_,i)=>'Axis '+(i+1));
+const pText=A.p_value<0.001?`${A.p_value.toExponential(2)} (p &lt; 0.001)`:f(A.p_value,4);
+const sigText=A.p_value<0.05?'statistically significant at α = 0.05 (reject independence)':'not statistically significant at α = 0.05 (fail to reject independence)';
+const dfStar=Math.min(R.length,C.length)-1,vSmall=0.1/Math.sqrt(dfStar),vMed=0.3/Math.sqrt(dfStar),vLarge=0.5/Math.sqrt(dfStar);
+const vLabel=A.cramers_v<vSmall?'negligible':A.cramers_v<vMed?'small to moderate (weak practical association)':A.cramers_v<vLarge?'moderate to large':'large';
+$('status').textContent=`${A.n} valid observations, ${A.dropped_rows} rejected. ${R.length} diseases, ${C.length} seasons.`;
+$('tables').innerHTML=table('Contingency table',R,C,A.observed,0)+table('Row and column totals (marginal frequencies)',[...R,...C],['Total','Share'],[...A.row_totals.map((v,i)=>[v,A.row_masses[i]]),...A.column_totals.map((v,i)=>[v,A.column_masses[i]])])+bars('Disease frequencies',R,A.row_totals)+bars('Season frequencies',C,A.column_totals);
+$('stats').innerHTML=`<p>Chi-square <b>${f(A.chi2,2)}</b> with <b>${A.dof}</b> degrees of freedom, <b>p = ${pText}</b> — ${sigText}. Cramér's V <b>${f(A.cramers_v)}</b> (${vLabel}, Cohen df* = ${dfStar} thresholds: ${f(vSmall,2)} / ${f(vMed,2)} / ${f(vLarge,2)}). Total inertia <b>${f(A.total_inertia,4)}</b>.</p><p><small>Note: Statistical significance (a small p-value) depends on sample size (n = ${A.n}) and only tests whether independence can be rejected. Do not confuse it with practical association strength, which is measured by Cramér's V.</small></p>`+table('Standardized residuals (orange: more than expected, blue: fewer)',R,C,A.std_residuals,2,true)+table('Expected frequencies',R,C,A.expected,1)+table('Row profiles',R,C,A.row_profiles)+table('Column profiles',R,C,A.column_profiles)+table('Chi-square distances between diseases',R,R,A.row_distances)+table('Chi-square distances between seasons',C,C,A.column_distances)+table('Inertia',axes,['Singular value','Eigenvalue','%','Cumulative %'],axes.map((_,i)=>[A.singular_values[i],A.eigenvalues[i],A.inertia_pct[i],A.cumulative_pct[i]]),4)+bars('Explained inertia (%)',axes,A.inertia_pct,1)+[['Disease',R,'row'],['Season',C,'column']].map(([n,l,k])=>table(n+' coordinates',l,axes,A[k+'_coords'])+table(n+' contributions',l,axes,A[k+'_contrib'])+table(n+' cos² (quality)',l,axes,A[k+'_cos2'])).join('');
+const poorly=[...R.filter((_,i)=>A.row_cos2[i][0]+(A.row_cos2[i][1]||0)<.5),...C.filter((_,j)=>A.column_cos2[j][0]+(A.column_cos2[j][1]||0)<.5)];
+$('reading').innerHTML='<h3>Reading the results</h3><ul>'+axes.slice(0,2).map((a,k)=>{const top=(l,c)=>l[c.map(v=>v[k]).indexOf(Math.max(...c.map(v=>v[k])))];return `<li>${a} holds ${f(A.inertia_pct[k],1)}% of inertia. Largest contributors: ${esc(top(R,A.row_contrib))} and ${esc(top(C,A.column_contrib))}.</li>`}).join('')+C.map((s,j)=>{const up=R.filter((_,i)=>A.std_residuals[i][j]>2);return `<li>${esc(s)}: ${up.length?'over-represented: '+esc(up.join(', ')):'no disease has a residual above 2'}.</li>`}).join('')+poorly.map(r=>`<li>${esc(r)} is poorly shown on this map (plane cos² &lt; 0.50); read it with care.</li>`).join('')+'</ul><p>These are associations in simulated data, not causes.</p>';
+map();fields()}
+$('type').onchange=()=>{fields();map()};
+$('go').onclick=async()=>{const counts={};document.querySelectorAll('#fields input').forEach(i=>counts[i.dataset.l]=Number(i.value));$('msg').textContent='';$('result').innerHTML='';
+try{const r=await fetch('/api/project/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:$('type').value,counts})});const d=await r.json();if(!r.ok)throw Error(d.error||d.detail||('Request failed ('+r.status+')'));
+map(d.coords);const ax=d.coords.map((_,i)=>'Axis '+(i+1));$('result').innerHTML=table('Projected coordinates',['New observation'],ax,[d.coords],3)+table('Residuals of the new observation',['Residual'],d.labels,[d.std_residuals],2,true)+`<p>Over-represented: ${esc(d.overrepresented.join(', ')||'none')}.${d.small_sample?' Sample is small, so do not rely on these residuals.':''} The red point is shown on the factor map.</p>`}catch(e){map();$('msg').textContent=e.message}};
+fetch('/api/analysis/').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{A=d;render()}).catch(()=>$('status').textContent='The analysis could not load. Check the server window and data/dataset.csv.');
+</script></html>
